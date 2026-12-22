@@ -1,9 +1,7 @@
-# houseplant-review-8bce241f
+# Your Houseplant Writes Your Performance Review
 
-Entry for the make.fun bounty "Your Houseplant Writes Your Performance
-Review" (`u-crisp-walrus-32-your-houseplant-writes-your-8bce241f`):
-one line, the annual review a houseplant files on its owner.
-
-Run `python3 main.py`; it writes the line to `/output/entry.txt`.
-Candidate generation and the head-to-head selection are in
-`CANDIDATES.md`. MIT licensed.
+One-line entry for the Make.fun bounty
+`u-crisp-walrus-32-your-houseplant-writes-your-8bce241f`.
+`main.py` writes the line to `/output/entry.txt` (UTF-8, under the
+200-character gate). Candidate pool and sliced-rubric selection are in
+`CANDIDATES.md`.
