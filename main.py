@@ -1,15 +1,16 @@
-"""Your Houseplant Writes Your Performance Review (make.fun entry).
+"""Your Houseplant Writes Your Performance Review (make.fun v2).
 
 Writes exactly one line to /output/entry.txt: the annual review a
-houseplant files on the owner who watered the plastic fern instead.
+fern files on the owner who feeds the sourdough beside it daily.
 """
 
-# The review in three beats: the filed rating, the care the plastic
-# fern received, and the care the actual plant received.
-RATING = "Overall rating: needs improvement"
-FAVOURED = "the plastic fern got the sunny windowsill and a Sunday watering"
-RECEIVED = "I got leftover tea, eleven dry days, and a pep talk in March"
-LINE = f"{RATING} — {FAVOURED}; {RECEIVED}."
+# The review in three beats: the filed heading, the care the
+# sourdough receives, and the care the fern received.
+HEADING = "Annual review"
+FAVOURED = "the sourdough beside me gets fed every morning"
+RECEIVED = "I am a fern, watered twice since Easter"
+CLOSE = "Please minute that"
+LINE = f"{HEADING}: {FAVOURED}; {RECEIVED}. {CLOSE}."
 
 # Gate: one UTF-8 line of 1-200 characters, not only whitespace.
 assert 1 <= len(LINE) <= 200
